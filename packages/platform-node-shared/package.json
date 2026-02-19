@@ -52,7 +52,7 @@
     "@effect/platform": "workspace:^",
     "@types/tar": "^6.1.12",
     "effect": "workspace:^",
-    "tar": "^6"
+    "tar": "^7"
   },
   "effect": {
     "generateExports": {
